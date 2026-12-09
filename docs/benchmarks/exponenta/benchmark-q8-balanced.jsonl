@@ -1,0 +1,2 @@
+{"case": "exact", "total_s": 6.688, "first_text_s": 4.595, "text_stream_s": 1.737, "text_chunks": 6, "usage": null, "finish_reason": "stop", "text": "EXPONENTA_Q8_OK"}
+{"case": "generate", "total_s": 20.191, "first_text_s": 2.177, "text_stream_s": 18.011, "text_chunks": 128, "usage": null, "finish_reason": "length", "text": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46"}
